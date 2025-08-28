@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keerthi Penke | Portfolio</title>
+  <style>
+    /* Global Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background: #f4f7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Navbar */
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      color: #38bdf8;
+    }
+    nav a {
+      margin: 0 1rem;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 80vh;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+    }
+    .hero p {
+      margin-top: 1rem;
+      max-width: 600px;
+      font-size: 1.2rem;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 4rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2.section-title {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #1e293b;
+      position: relative;
+    }
+    h2.section-title::after {
+      content: "";
+      width: 60px;
+      height: 4px;
+      background: #38bdf8;
+      display: block;
+      margin: 0.5rem auto 0;
+      border-radius: 2px;
+    }
+
+    /* About Section */
+    .about p {
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    /* Skills */
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      text-align: center;
+    }
+    .skill {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+    .skill:hover {
+      transform: translateY(-5px);
+      background: #38bdf8;
+      color: white;
+    }
+
+    /* Education */
+    .timeline {
+      border-left: 3px solid #38bdf8;
+      padding-left: 1.5rem;
+    }
+    .timeline-item {
+      margin-bottom: 1.5rem;
+    }
+    .timeline-item h3 {
+      color: #6366f1;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Certifications */
+    ul {
+      list-style: disc;
+      padding-left: 2rem;
+    }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+    }
+    .contact p {
+      margin: 0.5rem 0;
+    }
+    .contact a {
+      color: #38bdf8;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      background: #1e293b;
+      color: white;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <h1>Keerthi Penke</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Hello, I'm Keerthi 👋</h2>
+    <p>A hardworking and dedicated student with a passion for innovation and technology. Seeking opportunities to apply theoretical knowledge and hands-on skills to contribute effectively to projects.</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I am currently pursuing B.Sc in Computer Science at Aditya Degree College, with strong interest in web development, programming, and networking. 
+      I love solving problems, learning new technologies, and working in teams.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-list">
+      <div class="skill">C</div>
+      <div class="skill">Java</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">MS Office</div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>B.Sc Computer Science (MPCS)</h3>
+        <p>Aditya Degree College | 2023 - Present</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Intermediate (MPC)</h3>
+        <p>Sri Hanumantharaya College | 2020 - 2022</p>
+      </div>
+      <div class="timeline-item">
+        <h3>SSC (Matriculation)</h3>
+        <p>S.B.M.R.G.G High School | 2020</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+    <ul>
+      <li>Programming Essentials in C by Cisco</li>
+      <li>Mepro Pearson</li>
+      <li>Networking Basics by Cisco</li>
+      <li>Badges by HackerRank in C</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Email: <a href="mailto:keerthipenke1705@gmail.com">keerthipenke1705@gmail.com</a></p>
+    <p>Phone: <a href="tel:+918074197329">8074197329</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/keerthi-penke-4b463b2bb" target="_blank">linkedin.com/in/keerthi-penke</a></p>
+    <p>Location: Kakinada, Andhra Pradesh</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Keerthi Penke | Portfolio</p>
+  </footer>
+</body>
+</html>
